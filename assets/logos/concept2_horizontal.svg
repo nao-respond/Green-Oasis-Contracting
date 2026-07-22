@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="grad_ribbon_g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E4211" />
+      <stop offset="100%" stop-color="#1B7520" />
+    </linearGradient>
+    <linearGradient id="grad_ribbon_o" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1B7520" />
+      <stop offset="100%" stop-color="#3AC143" />
+    </linearGradient>
+    <linearGradient id="grad_gold_accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E5C158" />
+      <stop offset="100%" stop-color="#AA7C11" />
+    </linearGradient>
+    <filter id="goc_shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="2" dy="4" stdDeviation="4" flood-opacity="0.15" />
+    </filter>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;display=swap');
+      .goc-title {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 800;
+        fill: #0E4211;
+        font-size: 38px;
+        letter-spacing: 2px;
+      }
+      .goc-subtitle {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 600;
+        fill: #555555;
+        font-size: 14px;
+        letter-spacing: 7px;
+      }
+      .goc-tagline {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 400;
+        fill: #1B7520;
+        font-size: 10px;
+        letter-spacing: 3px;
+      }
+    </style>
+  </defs>
+
+  <!-- LOGO EMBLEM (Structural Ribbon) -->
+  <g transform="translate(15, 10)" filter="url(#goc_shadow)">
+    <!-- Base structural leaf loop (forms a G-like shape) -->
+    <path d="M90,10 C41,10 10,41 10,90 C10,139 41,170 90,170 C139,170 170,139 170,90 C170,75 165,60 155,50" fill="none" stroke="url(#grad_ribbon_g)" stroke-width="20" stroke-linecap="round" />
+
+    <!-- Inner Leaf/Oasis ribbon representing O -->
+    <path d="M90,45 C65,45 45,65 45,90 C45,115 65,135 90,135 C115,135 135,115 135,90" fill="none" stroke="url(#grad_ribbon_o)" stroke-width="16" stroke-linecap="round" />
+
+    <!-- Interlocking C loop with engineering angle -->
+    <path d="M125,120 L155,90 L125,60" fill="none" stroke="url(#grad_gold_accent)" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+
+    <!-- Little architectural leaf vein / construction beam line -->
+    <line x1="90" y1="10" x2="90" y2="170" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="10 8" opacity="0.3" />
+    <line x1="10" y1="90" x2="170" y2="90" stroke="#FFFFFF" stroke-width="4" stroke-dasharray="10 8" opacity="0.3" />
+  </g>
+
+  <!-- TYPOGRAPHY SECTION -->
+  <g transform="translate(220, 75)">
+    <text x="0" y="0" class="goc-title">GREEN OASIS</text>
+    <text x="3" y="28" class="goc-subtitle">GENERAL CONTRACTING</text>
+    <text x="4" y="48" class="goc-tagline">ENGINEERING SUSTAINABLE HORIZONS</text>
+  </g>
+</svg>

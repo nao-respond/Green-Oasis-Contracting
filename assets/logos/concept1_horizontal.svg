@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 200" width="100%" height="100%">
+  <defs>
+    <linearGradient id="goc_grad_green1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F5113" />
+      <stop offset="100%" stop-color="#1E8B24" />
+    </linearGradient>
+    <linearGradient id="goc_grad_green2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#125F17" />
+      <stop offset="100%" stop-color="#229D2A" />
+    </linearGradient>
+    <linearGradient id="goc_grad_gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D4AF37" />
+      <stop offset="50%" stop-color="#F3E5AB" />
+      <stop offset="100%" stop-color="#AA7C11" />
+    </linearGradient>
+    <linearGradient id="goc_grad_accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E8B24" />
+      <stop offset="100%" stop-color="#89E300" />
+    </linearGradient>
+    <filter id="goc_shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="2" dy="3" stdDeviation="3" flood-opacity="0.15" />
+    </filter>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&amp;display=swap');
+      .goc-title {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 800;
+        fill: #113D14;
+        font-size: 38px;
+        letter-spacing: 2px;
+      }
+      .goc-subtitle {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 600;
+        fill: #555555;
+        font-size: 14px;
+        letter-spacing: 7px;
+      }
+      .goc-tagline {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 400;
+        fill: #1E8B24;
+        font-size: 10px;
+        letter-spacing: 3px;
+      }
+      .goc-char {
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 800;
+        fill: #FFFFFF;
+        font-size: 56px;
+      }
+    </style>
+  </defs>
+
+  <!-- LOGO EMBLEM (Left Aligned, 180x180 box) -->
+  <g transform="translate(10, 10)">
+    <!-- G Block -->
+    <rect x="0" y="0" width="85" height="85" rx="12" fill="url(#goc_grad_green1)" filter="url(#goc_shadow)" />
+    <text x="42.5" y="63" text-anchor="middle" class="goc-char">G</text>
+
+    <!-- O Block -->
+    <rect x="95" y="0" width="85" height="85" rx="12" fill="url(#goc_grad_green2)" filter="url(#goc_shadow)" />
+    <text x="137.5" y="63" text-anchor="middle" class="goc-char">O</text>
+
+    <!-- C Block -->
+    <rect x="0" y="95" width="85" height="85" rx="12" fill="url(#goc_grad_green2)" filter="url(#goc_shadow)" />
+    <text x="42.5" y="158" text-anchor="middle" class="goc-char">C</text>
+
+    <!-- Triangle/Growth Block -->
+    <rect x="95" y="95" width="85" height="85" rx="12" fill="#FFFFFF" filter="url(#goc_shadow)" />
+    <!-- Stylized Leaf/Triangle pointing top-right to represent growth and oasis -->
+    <path d="M99,176 L176,99 L176,176 Z" fill="url(#goc_grad_accent)" rx="4" />
+    <path d="M110,176 L176,110 L176,176 Z" fill="url(#goc_grad_gold)" opacity="0.4" />
+  </g>
+
+  <!-- TYPOGRAPHY SECTION -->
+  <g transform="translate(220, 75)">
+    <text x="0" y="0" class="goc-title">GREEN OASIS</text>
+    <text x="3" y="28" class="goc-subtitle">GENERAL CONTRACTING</text>
+    <text x="4" y="48" class="goc-tagline">BUILDING A BETTER FUTURE</text>
+  </g>
+</svg>
